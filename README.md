@@ -1,133 +1,192 @@
-# Video Analytics: User provides specific input object names (Graph Analytics: Counting, speed, and distance estimation)
 
-![Screenshot from 2024-06-08 13-55-23](https://github.com/VK-Ant/Computervision_Exploration/assets/75832198/abf8b6cc-04eb-4ac8-8a77-608f9c5c1f93)
+# Computer Vision Exploration Project
 
-Refer to this file: VideoAnalytics_User_Input_SpecificObject_Analytics.ipynb
+**Exploring Computer Vision through experimentation, implementation, and continuous learning.**
 
+A collection of computer vision experiments, practical implementations, and research explorations covering image processing, object detection, video analytics, depth estimation, segmentation, tracking, and more.
 
-# 1. Volume Control using OpenCV, MediaPipe
+This repository represents 3+ years of hands-on exploration in Computer Vision — learning different approaches, experimenting with deep learning models, and translating ideas into working implementations.
 
-![output](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/0656d13e-598f-4fa0-81cf-7954d107004e)
+🔗 **Repository:** [ComputerVision-Exploration-Project](https://github.com/VK-Ant/ComputerVision-Exploration-Project)
 
-```bash
-git clone https://github.com/VK-Ant/ComputerVision_Exploration
+---
 
-cd ComputerVision_Exploration
+## Areas of Exploration
 
-pip3 install -r requirements.txt
+| Area | Technologies / Approaches |
+|---|---|
+| Object Detection | YOLOv8, YOLOv11, DINOv2 |
+| Object Tracking | YOLO-based tracking and video analytics |
+| Depth Estimation | MiDaS, DINOv2 |
+| Image Segmentation | DINOv2, instance segmentation |
+| Video Analytics | Object counting, speed and distance estimation |
+| Optical Character Recognition | EasyOCR |
+| Face Analysis | MediaPipe, Face Mesh, Head Pose Estimation |
+| Image Processing | OpenCV |
+| Dataset Preparation | YOLO Auto-Annotation, XML Annotation |
+| Geospatial Analytics | GeoPy, Folium |
+| Model Optimization | Performance measurement and optimization techniques |
 
-python ./volume_control.py
+## Projects & Implementations
 
-```
+### 1. Video Analytics – Object Counting, Speed & Distance Estimation
 
-# 2. DepthMap using MiDas (Deeplearning Method) with FPS Measurement 
+Video analytics experiments involving user-defined object selection, object detection, counting, speed estimation, and distance measurement.
 
-![Screenshot 2023-10-01 215607](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/a029652f-a68d-4042-a51e-8a9b62353a63)
+- User-defined object selection for targeted analytics.
+- Object counting and tracking.
+- Speed and distance estimation.
+- Graph-based analytics and visualization.
 
-```bash
-git clone https://github.com/VK-Ant/ComputerVision_Exploration
+**Notebook:** `VideoAnalytics_User_Input_SpecificObject_Analytics.ipynb`
 
-cd ComputerVision_Exploration
+### 2. Depth Estimation using MiDaS
 
-pip3 install -r requirements.txt
+Monocular depth estimation using the MiDaS deep learning model, with real-time visualization and FPS measurement.
 
-python ./depth_m.py
+![MiDaS Depth Estimation](https://github.com/VK-Ant/ComputerVision-Exploration-Project/assets/75832198/a029652f-a68d-4042-a51e-8a9b62353a63)
 
-```
-MiDas Model Downloaded by : https://github.com/isl-org/MiDaS
+**Implementation:** `depth_m.py`
 
-# 3. Optical character Recognition using EasyOCR (Single and multiple line character extraction)
+**Reference:** [MiDaS – Intel ISL](https://github.com/isl-org/MiDaS)
 
-![Screenshot from 2023-10-09 11-18-59](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/5c4e5d12-3a34-4b11-9cbf-774e94d17728)
+### 3. Depth Estimation & Segmentation using DINOv2
 
-```bash
-git clone https://github.com/VK-Ant/ComputerVision_Exploration
+Exploring visual representations from DINOv2 for depth-related analysis and image segmentation.
 
-cd ComputerVision_Exploration
+![DINOv2 Exploration](https://github.com/VK-Ant/ComputerVision-Exploration-Project/assets/75832198/96919497-3077-49a8-b2ef-e5baa9425415)
 
-pip3 install -r requirements.txt
+**Implementation:** `depth_dinoV2.py`
 
-python ./ocr.py
+### 4. Object Detection & Region-Based Counting using YOLOv8
 
-```
+Object detection and region-based counting, including counting objects crossing predefined regions in video streams.
 
-# 4. Cow counting using YoloV8 (Region based counting)
+![YOLOv8 Object Counting](https://github.com/VK-Ant/ComputerVision-Exploration-Project/assets/75832198/bda31933-ac9d-401d-8898-a223aaab3577)
 
-![Screenshot from 2023-10-09 17-23-46](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/bda31933-ac9d-401d-8898-a223aaab3577)
-
-
-```bash
-git clone https://github.com/VK-Ant/ComputerVision_Exploration
-
-cd ComputerVision_Exploration
-
-pip3 install -r requirements.txt
-
-python3 yolov8_counter.py --source "co.mp4" --save-img --view-img
-
-```
-credit: https://github.com/ultralytics/ultralytics/tree/main/examples/YOLOv8-Region-Counter
-
-# 5. DepthMap and Segmentation using DinoV2
-
-![Figure 2023-10-10 102602](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/96919497-3077-49a8-b2ef-e5baa9425415)
-![Figure 2023-10-10 102659](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/81de1b85-3b60-4308-b304-5470730012c1)
-![Figure 2023-10-10 102548](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/e04a11c8-76a8-4c80-9511-97c227fbf829)
+**Implementation:** `yolov8_counter.py`
 
 ```bash
-git clone https://github.com/VK-Ant/ComputerVision_Exploration
-
-cd ComputerVision_Exploration
-
-pip3 install -r requirements.txt
-
-python3 depth_dinoV2.py
-
+python yolov8_counter.py --source "co.mp4" --save-img --view-img
 ```
-# 6. GeoPy: Distance calculation using two place (Folium)
 
-![Screenshot from 2023-10-16 12-09-49](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/66f27f83-b880-4930-95f9-15aca56fe610)
+**Reference:** [Ultralytics Region Counter](https://github.com/ultralytics/ultralytics/tree/main/examples/YOLOv8-Region-Counter)
 
-Code: https://www.kaggle.com/code/venkatkumar001/geopy-folium-distancecalculationbetweentwoplace
+### 5. Optical Character Recognition using EasyOCR
 
-# 7. Face Swap using Mediapipe (hulk and joker)
+Text extraction from images, covering single-line and multiple-line character recognition.
+
+![OCR using EasyOCR](https://github.com/VK-Ant/ComputerVision-Exploration-Project/assets/75832198/5c4e5d12-3a34-4b11-9cbf-774e94d17728)
+
+**Implementation:** `ocr.py`
+
+### 6. Interactive Volume Control using OpenCV & MediaPipe
+
+A computer vision-based volume control experiment using hand landmarks and finger-distance measurements.
+
+![Hand Gesture Volume Control](https://github.com/VK-Ant/ComputerVision-Exploration-Project/assets/75832198/0656d13e-598f-4fa0-81cf-7954d107004e)
+
+**Implementation:** `volume_control.py`
+
+### 7. Face Mesh & Face Swap using MediaPipe
+
+Exploring facial landmarks, face mesh detection, and interactive face-swapping effects.
+
+Experiments include:
+- Hulk and Joker face swap.
+- Halloween-themed interactive face effects.
+- Facial landmark detection and manipulation.
+
+![Face Mesh Exploration](https://github.com/VK-Ant/ComputerVision-Exploration-Project/assets/75832198/a0cbb3c1-ecf3-4953-8621-b71743594869)
+
+**Implementations:** `webcamFaceMeshExorcist.py` · `smoke.py`
+
+**Reference:** [Google MediaPipe](https://developers.google.com/mediapipe)
+
+### 8. Object Detection & Automatic Dataset Annotation
+
+Experiments with YOLO-based object detection and automated dataset preparation.
+
+- Detecting specific objects from images.
+- Automatically extracting and organizing detected objects.
+- Generating XML annotations for object detection datasets.
+
+**Notebooks:**
+- `Autolabel_Particular_object.ipynb`
+- `AutoAnnotation_XML_Horse.ipynb`
+
+### 9. Geospatial Distance Calculation using GeoPy & Folium
+
+Calculating distances between geographical locations and visualizing them using interactive maps.
+
+**Kaggle:** [GeoPy – Distance Calculation between Two Places](https://www.kaggle.com/code/venkatkumar001/geopy-folium-distancecalculationbetweentwoplace)
+
+---
+
+## Additional Explorations
+
+Beyond the featured implementations, this repository contains other experiments and notebooks.
+
+| Exploration | Implementation |
+|---|---|
+| 3D Object Detection | `3D_object_detection_mp.py` |
+| Car Parking System | `Car Parking system/` |
+| Glass Virtual Try-On | `Glass_Tryon/` |
+| Head Estimation & Face Swap | `Head_estimation_faceswap/` |
+| Lane Detection | `lane.py` |
+| Traffic Light Detection & Classification | `trafficlight-detection-classification-tf.ipynb` |
+| YOLOv11 Exploration | `yolov11_exploration.ipynb` |
+| YOLOv8 Visual Exploration | `yolov8n_VisualExplore.ipynb` |
+| Video Action & Object Detection | `VideoAction_ObjectDetection.ipynb` |
+| Cow Detection & Tracking | `cow_tracking.ipynb` |
+| Image Processing | `Image_processing_exploration.ipynb` |
+| Model Optimization | `ModelOptimizationTechniques.ipynb` |
+| Performance Measurement | `ModelOptimization_PerformanceMeasure.ipynb` |
+| Instance Segmentation & Object Detection | `Instantsegmentation_uniqueObjectdetection_analytics.ipynb` |
+
+## Getting Started
+
+### Clone the Repository
 
 ```bash
-git clone https://github.com/VK-Ant/ComputerVision_Exploration
-
-cd ComputerVision_Exploration
-
-pip3 install -r requirements.txt
-
-python ./webcamFaceMeshExorcist.py 
-
+git clone https://github.com/VK-Ant/ComputerVision-Exploration-Project.git
+cd ComputerVision-Exploration-Project
 ```
-![Screenshot from 2023-10-19 15-08-48](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/a0cbb3c1-ecf3-4953-8621-b71743594869)
 
-### **Reference: https://developers.google.com/mediapipe**
-
-# 8. Face Swap with interaction using Mediapipe (Halloween)
+### Install Dependencies
 
 ```bash
-
-python ./smoke.py 
-
+pip install -r requirements.txt
 ```
-![Screenshot 2023-10-31 142617](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/28bd87ee-d453-4375-93f0-b34e91b528e4)
 
-# 9. YoloV8: Object detection (AutoLabelling process) and stored the object in particular folder
+### Run an Experiment
 
-- Try yourself in colab
+For example, to run the volume control implementation:
 
-- Autolabel_Particular_object.ipynb
+```bash
+python volume_control.py
+```
 
-![Screenshot from 2024-01-01 18-44-41](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/1ca0c7f5-68b0-4ba2-af73-2ab6762e3d9a)
+To run other experiments, refer to their respective Python scripts or Jupyter notebooks.
 
-- AutoAnnotation_XML_Horse.ipynb
+> **Note:** Individual experiments may require additional model weights, dependencies, or configuration. Refer to the corresponding implementation and original model documentation.
 
-![Screenshot from 2024-01-06 14-48-34](https://github.com/VK-Ant/ComputerVision_Exploration/assets/75832198/402d7afe-b693-415c-a031-74e7e4eee848)
+## Technologies
 
+Python · OpenCV · PyTorch · MediaPipe · YOLO · DINOv2 · MiDaS · EasyOCR · GeoPy · Folium · Jupyter Notebook
 
+## A Note on This Repository
 
-# **🤗Happy Learning🤗**
+Computer Vision is a field I have continuously explored through hands-on experimentation, implementation, and learning.
 
+This repository brings together those explorations in one place — from fundamental image processing and traditional computer vision techniques to deep learning-based vision models and video analytics.
+
+Not every experiment is intended to be a production-ready solution. Some are learning exercises, some are technical explorations, and others are practical implementations.
+
+The goal has always been simple: **Understand how things work. Experiment with ideas. Build something meaningful.**
+
+---
+
+**Happy Exploring!** 🚀
+
+[GitHub](https://github.com/VK-Ant) · [Portfolio](https://vk-ant.github.io/Venkatkumar)
